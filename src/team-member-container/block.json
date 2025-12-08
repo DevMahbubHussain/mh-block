@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "mhblock/team-member-container",
+	"version": "0.1.0",
+	"title": "Team Member",
+	"category": "mhblock",
+	"icon": "image-filter",
+	"description": "Team Member",
+	"example": {},
+	"supports": {
+		"html": false
+	},
+	"textdomain": "mhblock",
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"viewScript": "file:./view.js"
+}

@@ -1,0 +1,31 @@
+/**
+ * The following styles get applied inside the editor only.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+
+.wp-block-create-block-fresh {
+	border: 1px dotted #f00;
+}
+
+
+.wp-block-mhblock-notice-block {
+    border-left: 5px solid #ccc;
+    padding: 15px;
+}
+
+/* Styling for the Warning Alert */
+.wp-block-mhblock-alert.alert-type-warning {
+    /* Example: Add a specific border color for warnings */
+    border: 1px solid #ffcc00;
+    box-shadow: 0 0 5px rgba(255, 165, 0, 0.5);
+}
+
+/* You would repeat this for other types */
+.wp-block-mhblock-alert.alert-type-success {
+    border: 1px solid #4CAF50;
+}
+
+.wp-block-mhblock-alert.alert-type-error {
+    border: 1px solid #f44336;
+}

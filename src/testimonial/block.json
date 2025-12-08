@@ -1,0 +1,40 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "mhblock/testimonial",
+	"version": "0.1.0",
+	"title": "Testimonial Block",
+	"category": "mhblock",
+	"icon": "admin-users",
+	"description": "Alert Block",
+	"example": {},
+	"supports": {
+		"html": false
+	},
+	"attributes": {
+		"name": {
+			"type": "string",
+			"default": " Mahbub Hussain"
+		},
+
+		"title": {
+			"type": "string",
+			"default": " Your Title"
+		},
+
+		"message": {
+			"type": "string",
+			"default": "Type your message"
+		},
+
+		"phtoUrl": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"textdomain": "mhblock",
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"viewScript": "file:./view.js"
+}

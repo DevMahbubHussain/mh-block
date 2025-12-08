@@ -1,0 +1,44 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "mhblock/woo-product-list",
+	"version": "0.1.0",
+	"title": "WooProduct",
+	"category": "mhblock",
+	"icon": "database-add",
+	"description": "WooCommerce Product Listings",
+	"example": {},
+	"supports": {
+		"html": false
+	},
+	"attributes": {
+		"perPage": {
+			"type": "number",
+			"default": 4
+		},
+
+		"column": {
+			"type": "number",
+			"default": 3
+		},
+		"orderBy":{
+           "type":"string",
+		   "default":"date"
+		},
+		"order":{
+			"type":"string",
+			"default":"desc"
+		},
+		"category":{
+			"type":"string",
+			"default":""
+		}
+
+	},
+	"textdomain": "mhblock",
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}
